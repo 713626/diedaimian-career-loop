@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密安全报告
+    url: https://github.com/713626/diedaimian-career-loop/security/advisories/new
+    about: 不要在公开 Issue 中发布漏洞利用细节、凭据或用户数据

@@ -1,0 +1,38 @@
+name: 缺陷报告
+description: 提交一个可以复现的产品或工程问题
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: 请先删除简历、电话、邮箱、Cookie、Token 和真实投递记录。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题
+      description: 发生了什么？它影响了哪一步求职任务？
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: "1. 打开…\n2. 选择…\n3. 看到…"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: dropdown
+    id: data
+    attributes:
+      label: 是否已删除个人信息和凭据？
+      options:
+        - 是
+        - 不确定，暂不提交附件
+    validations:
+      required: true

@@ -1,0 +1,27 @@
+name: 产品反馈
+description: 提交用户问题、资格误判或流程改进建议
+title: "[Product] "
+labels:
+  - product-feedback
+body:
+  - type: textarea
+    id: user_problem
+    attributes:
+      label: 用户与场景
+      description: 谁在什么情况下遇到了什么问题？请勿填写可识别个人身份的信息。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据
+      description: 提供公开来源、匿名复现过程或任务观察。没有证据时请明确写“假设”。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期望结果与衡量方式
+      description: 用户应能完成什么？如何判断改动有效？
+    validations:
+      required: true
